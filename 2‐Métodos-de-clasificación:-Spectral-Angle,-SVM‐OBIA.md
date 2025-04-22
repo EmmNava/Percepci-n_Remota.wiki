@@ -15,6 +15,8 @@
 - Parámetro C: 1.0  # Controla el margen de clasificación  
 - Gamma: 0.1  # Afecta la flexibilidad del modelo  
 
+https://www.youtube.com/watch?v=vXOxEHQfDxs&list=PLbqTGkbI8xMNLM5WOjQoZ1nUlLkNS3yrg
+
 # Fórmula en SAGA:
 NDVI_diff = (NDVI_2025 - NDVI_2020) > 0.2  
 
