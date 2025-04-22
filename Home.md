@@ -1,31 +1,19 @@
-# 🌐 Guía de Prácticas: Procesamiento de Imágenes Satelitales en SAGA GIS  
-*Materia: [Nombre] - Profesor: [Nombre] - Autor: Tu nombre*  
+# 🛰️ Guía de Procesamiento de Imágenes Satelitales en SAGA GIS
+
+**Materia**: [Nombre de la materia]  
+**Autor**: [Tu nombre]  
+**Última actualización**: Febrero 2025  
 
 ---
 
-## 📌 **Índice**  
-1. [Interpretación visual de imágenes (Práctica X-4h)](#1-interpretación-visual-de-imágenes)  
-2. [Clasificación no supervisada: K-means/Isodata](#2-clasificación-no-supervisada)  
-... *(lista todas las prácticas en orden)*  
+## 📚 Índice de Prácticas
+1. [Interpretación visual de imágenes](/1-Interpretacion-visual)  
+2. [Métodos de clasificación: Spectral Angle, SVM-OBIA](/2-Clasificacion-Spectral-SVM)  
+3. [Clasificación no supervisada: K-means/Isodata](/3-Kmeans-Isodata)  
+[... y así sucesivamente ...]
 
 ---
 
-## 1. Interpretación visual de imágenes (Práctica X-4h)  
-**Objetivo**: Identificar características usando composiciones RGB.  
-
-### 📝 Pasos en SAGA GIS  
-1. **Cargar bandas Landsat**:  
-   - `File > Grid > Load` > Seleccionar bandas 4 (rojo), 3 (verde), 2 (azul).  
-2. **Generar composición**:  
-   - `Modules > Imagery > RGB Composite` > Asignar bandas.  
-3. **Resultado**:  
-   ![Falso color](https://via.placeholder.com/400x200?text=Ejemplo+RGB+Landsat) *(reemplaza con tu imagen)*  
-
----
-
-## 2. Clasificación no supervisada: K-means/Isodata  
-**Módulo**: `Imagery > Classification > Cluster Analysis`  
-```python
-# Parámetros clave:  
-- Número de clusters: 5  
-- Método: K-means (iteraciones: 100)  
+## 💾 Datos de Práctica
+- [Descargar imágenes Landsat](https://earthexplorer.usgs.gov/)
+- [Descargar imágenes Sentinel](https://scihub.copernicus.eu/)
