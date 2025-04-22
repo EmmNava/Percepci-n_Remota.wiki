@@ -1,13 +1,24 @@
-## 📷 Interpretación visual de imágenes (Práctica X-4h)
+## 🌄 Práctica X-4h: Interpretación visual de imágenes Landsat  
+**Fecha**: 31-01-2025  
 
-### Objetivo
-Aprender a identificar características geográficas mediante composiciones RGB.
+### 🔍 Objetivo  
+Identificar usos de suelo mediante composiciones RGB y falso color.  
 
-### Pasos:
-1. Cargar bandas en SAGA:
-   - `File > Grid > Load` > Banda 4 (Rojo), 3 (Verde), 2 (Azul)
-2. Generar composición:
-   - `Modules > Imagery > RGB Composite`
+### 🛠️ Pasos en SAGA GIS  
+1. **Cargar bandas**:  
+   - `File > Grid > Load` > Seleccionar:  
+     - Banda 4 (Rojo)  
+     - Banda 3 (Verde)  
+     - Banda 2 (Azul)  
+2. **Generar composición**:  
+   - `Modules > Imagery > RGB Composite` > Asignar bandas.  
+3. **Ajustar visualización**:  
+   - `Tools > Color Tables` > Elegir paleta "Viridis".  
 
-### Ejemplo CDMX:
-![Falso color CDMX](/attachments/ejemplo-rgb.png) *(reemplaza con tu imagen)*
+### 📊 Ejemplo con CDMX  
+| Composición | Uso de suelo identificable |  
+|-------------|---------------------------|  
+| **RGB Natural** (4-3-2) | Áreas urbanas (gris), agua (azul oscuro). |  
+| **Falso Color** (5-4-3) | Vegetación (rojo intenso), suelo desnudo (verde amarillento). |  
+
+![Comparación RGB](https://via.placeholder.com/600x200?text=Ejemplo+RGB+vs+Falso+Color) *(Reemplaza con tu imagen)*  
