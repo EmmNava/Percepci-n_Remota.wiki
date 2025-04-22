@@ -1,7 +1,7 @@
 # 🛰️ Guía de Procesamiento de Imágenes Satelitales en SAGA GIS
 
-**Materia**: [Nombre de la materia]  
-**Autor**: [Tu nombre]  
+**Materia**: [Identificación de Patrones y Aplicación en la Percepción Remota]  
+**Autor**: [Mtro. Daniel López López Biol. Jesús Emmanuel Nava Ramírez ]  
 **Última actualización**: Febrero 2025  
 
 ---
