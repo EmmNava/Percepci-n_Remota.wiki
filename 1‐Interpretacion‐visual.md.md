@@ -22,3 +22,8 @@ Identificar usos de suelo mediante composiciones RGB y falso color.
 | **Falso Color** (5-4-3) | Vegetación (rojo intenso), suelo desnudo (verde amarillento). |  
 
 ![Comparación RGB](https://via.placeholder.com/600x200?text=Ejemplo+RGB+vs+Falso+Color) *(Reemplaza con tu imagen)*  
+
+flowchart LR
+    A[Imagen Landsat] --> B(Preprocesamiento)
+    B --> C[K-means]
+    C --> D[Mapa temático]
