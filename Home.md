@@ -10,7 +10,7 @@
 1. [Interpretación visual de imágenes](/1-Interpretacion-visual)  
 2. [Métodos de clasificación: Spectral Angle, SVM-OBIA](/2-Clasificacion-Spectral-SVM)  
 3. [Clasificación no supervisada: K-means/Isodata](/3-Kmeans-Isodata)  
-[... y así sucesivamente ...]
+
 
 ---
 
