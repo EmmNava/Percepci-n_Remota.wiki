@@ -14,3 +14,14 @@
 - Tipo de kernel: RBF (Radial Basis Function)  
 - Parámetro C: 1.0  # Controla el margen de clasificación  
 - Gamma: 0.1  # Afecta la flexibilidad del modelo  
+
+# Fórmula en SAGA:
+NDVI_diff = (NDVI_2025 - NDVI_2020) > 0.2  
+
+
+🎓 RECOMENDACIONES PARA EL PROFESOR
+Incluir en la guía un glosario de términos técnicos.
+
+Agregar ejercicios de autoevaluación (ej: "Calcule el NDVI para esta imagen").
+
+Usar datos de prueba estandarizados (ej: una zona pequeña de CDMX).
